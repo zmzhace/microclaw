@@ -1,0 +1,27 @@
+# 推送到 GitHub 的步骤
+
+## 1. 在 GitHub 创建仓库
+
+访问: https://github.com/new
+
+- Repository name: microclaw
+- Description: A lightweight, extensible AI agent framework with multi-agent support
+- Public
+- 不要勾选任何初始化选项
+
+点击 "Create repository"
+
+## 2. 推送代码
+
+在 microclaw 目录下运行:
+
+cd ~/microclaw
+git remote add origin https://github.com/zmzhace/microclaw.git
+git branch -M main
+git push -u origin main
+
+## 3. 完成
+
+访问: https://github.com/zmzhace/microclaw
+
+你的代码就上传成功了！
