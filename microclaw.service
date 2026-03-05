@@ -1,0 +1,19 @@
+[Unit]
+Description=MicroClaw AI Assistant
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/root/microclaw
+ExecStart=/usr/bin/python3 /root/microclaw/main.py
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+# 环境变量
+Environment="PYTHONUNBUFFERED=1"
+
+[Install]
+WantedBy=multi-user.target
